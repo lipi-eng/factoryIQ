@@ -1,0 +1,69 @@
+Decision Tree Rules (top 4 levels)
+============================================================
+|--- machine_enc <= 1.50
+|   |--- material_hardness <= 241.75
+|   |   |--- tool_wear <= 58.28
+|   |   |   |--- temperature <= 507.70
+|   |   |   |   |--- temperature <= 258.74
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- temperature >  258.74
+|   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- temperature >  507.70
+|   |   |   |   |--- class: 0
+|   |   |--- tool_wear >  58.28
+|   |   |   |--- material_hardness <= 190.60
+|   |   |   |   |--- pressure <= 59.30
+|   |   |   |   |   |--- class: 1
+|   |   |   |   |--- pressure >  59.30
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- material_hardness >  190.60
+|   |   |   |   |--- class: 0
+|   |--- material_hardness >  241.75
+|   |   |--- pressure <= 38.18
+|   |   |   |--- class: 0
+|   |   |--- pressure >  38.18
+|   |   |   |--- temperature <= 285.57
+|   |   |   |   |--- class: 0
+|   |   |   |--- temperature >  285.57
+|   |   |   |   |--- temperature <= 471.99
+|   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |   |--- temperature >  471.99
+|   |   |   |   |   |--- class: 0
+|--- machine_enc >  1.50
+|   |--- material_hardness <= 311.65
+|   |   |--- temperature <= 480.57
+|   |   |   |--- tool_wear <= 52.63
+|   |   |   |   |--- temperature <= 255.40
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- temperature >  255.40
+|   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- tool_wear >  52.63
+|   |   |   |   |--- pressure <= 47.65
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pressure >  47.65
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |--- temperature >  480.57
+|   |   |   |--- material_hardness <= 184.20
+|   |   |   |   |--- class: 0
+|   |   |   |--- material_hardness >  184.20
+|   |   |   |   |--- class: 0
+|   |--- material_hardness >  311.65
+|   |   |--- temperature <= 410.73
+|   |   |   |--- tool_wear <= 49.77
+|   |   |   |   |--- feed_rate <= 0.22
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- feed_rate >  0.22
+|   |   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- tool_wear >  49.77
+|   |   |   |   |--- class: 0
+|   |   |--- temperature >  410.73
+|   |   |   |--- pressure <= 58.82
+|   |   |   |   |--- speed <= 1572.80
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- speed >  1572.80
+|   |   |   |   |   |--- class: 0
+|   |   |   |--- pressure >  58.82
+|   |   |   |   |--- material_hardness <= 339.05
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- material_hardness >  339.05
+|   |   |   |   |   |--- class: 0

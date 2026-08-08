@@ -1,0 +1,10 @@
+Feature,SHAP (XGBoost),RF Importance,XGB Importance,DT Importance,SHAP Rank
+Machine ID,0.50678,0.15001,0.20329,0.2934,1
+Material Hardness,0.30622,0.14554,0.10688,0.21703,2
+Tool Wear (%),0.29973,0.15513,0.10189,0.12678,3
+Temperature (°C),0.25724,0.16902,0.10537,0.22775,4
+Feed Rate (mm/rev),0.18452,0.08637,0.08537,0.02899,5
+Pressure (bar),0.17051,0.09087,0.08757,0.04103,6
+Production Time (min),0.13843,0.07786,0.0821,0.04841,7
+Speed (RPM),0.11923,0.0783,0.08449,0.01662,8
+Material Type,0.07272,0.0469,0.14304,0.0,9
